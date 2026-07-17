@@ -21,47 +21,11 @@ The objective of this project is to verify the functionality of the FIFO using r
 - Config DB based virtual interface connection
 
 ---
-
 ## Verification Architecture
 
-                    +------------------+
-                    |       TEST       |
-                    +--------+---------+
-                             |
-                    +--------v---------+
-                    |       ENV        |
-                    +--------+---------+
-                             |
-           +-----------------+-----------------+
-           |                                   |
-   +-------v--------+                  +-------v--------+
-   |     AGENT      |                  |   SCOREBOARD   |
-   +-------+--------+                  +----------------+
-           |
-   +-------+--------+
-   |                |
-+--v---+       +----v----+
-|SEQ   |------>| DRIVER  |
-+------+       +----+----+
-                    |
-                    |
-              Virtual Interface
-                    |
-              +-----v-----+
-              | FIFO DUT  |
-              +-----+-----+
-                    |
-              +-----v-----+
-              |  MONITOR  |
-              +-----+-----+
-                    |
-             Analysis Port
-                    |
-             +------v------+
-             | SCOREBOARD  |
-             +-------------+
-
----
+<p align="center">
+  <img src="docs/architecture_fifo.png" alt="UVM Verification Architecture" width="900"/>
+</p>
 
 ## Directory Structure
 
